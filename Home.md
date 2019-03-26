@@ -1,4 +1,4 @@
-Please follow the following instructions to dowload the image file to the DAQ :+1: 
+Please follow the following instructions to program the firmware image to the DAQ : 
 
 - Download and Install de cypress EZ-USB FX3 SDK ( https://www.cypress.com/documentation/software-and-drivers/ez-usb-fx3-software-development-kit )
 - Or Download the USB Control Center [here](https://github.com/myriadrf/RASDR/tree/master/host/CyControl).
