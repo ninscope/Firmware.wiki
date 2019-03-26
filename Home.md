@@ -1,3 +1,10 @@
+[Hardware](https://github.com/ninscope/Hardware/wiki)
+
+[Firmware](https://github.com/ninscope/Firmware/wiki)
+
+[Software](https://github.com/ninscope/Software/wiki)
+
+
 Please follow the instructions to program the firmware image to the DAQ : 
 
 - Download and Install de cypress EZ-USB FX3 SDK ( https://www.cypress.com/documentation/software-and-drivers/ez-usb-fx3-software-development-kit )
