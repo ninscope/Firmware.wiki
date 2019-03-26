@@ -18,4 +18,4 @@ Select the device and select Program->FX3-I2C EEPROM from the menu.
 ![](https://scope.nin.knaw.nl/wp-content/uploads/2019/03/CyControlProg.png)
 
 -Select the firmware image you downloaded from the github.
-https://github.com/ninscope/Firmware/blob/master/
+
