@@ -8,7 +8,7 @@ Please follow the instructions to program the firmware image to the DAQ :
 - to close.
 
 ![](https://scope.nin.knaw.nl/wp-content/uploads/2019/03/DAQ_K1close.png)
-- Connect the USB cable to your computer.
+- Connect the DAQ to your computer.
 - Start the Cypress Control Center utility.
 
 ![](https://scope.nin.knaw.nl/wp-content/uploads/2019/03/CyControl.png)
