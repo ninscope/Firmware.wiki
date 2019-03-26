@@ -4,10 +4,10 @@ Please follow the instructions to program the firmware image to the DAQ :
 - Or Download the USB Control Center [here](https://github.com/myriadrf/RASDR/tree/master/host/CyControl).
 - Set the K1 jumper from open.
 
-![](https://scope.nin.knaw.nl/wp-content/uploads/2019/03/DAQ_K1open.png)
+![](https://scope.nin.knaw.nl/wp-content/uploads/2019/03/DAQ_K1open_.png)
 - to close.
 
-![](https://scope.nin.knaw.nl/wp-content/uploads/2019/03/DAQ_K1close.png)
+![](https://scope.nin.knaw.nl/wp-content/uploads/2019/03/DAQ_K1close_.png)
 - Connect the DAQ to your computer.
 - Start the Cypress Control Center utility.
 
