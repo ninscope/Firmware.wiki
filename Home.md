@@ -1,9 +1,6 @@
-[Hardware](https://github.com/ninscope/Hardware/wiki)
-
-[Firmware](https://github.com/ninscope/Firmware/wiki)
-
-[Software](https://github.com/ninscope/Software/wiki)
-
+[ [Hardware](https://github.com/ninscope/Hardware/wiki) ]
+[ [Firmware](https://github.com/ninscope/Firmware/wiki) ]
+[ [Software](https://github.com/ninscope/Software/wiki) ]
 
 Please follow the instructions to program the firmware image to the DAQ : 
 
