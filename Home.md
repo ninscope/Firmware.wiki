@@ -18,7 +18,7 @@ Please follow the instructions to program the firmware image to the DAQ :
 
 ![](https://scope.nin.knaw.nl/wp-content/uploads/2019/03/CyControl.png)
 
-Select the device and select Program->FX3-I2C EEPROM from the menu.
+Select the device and select Program->FX3->I2C EEPROM from the menu.
 
 ![](https://scope.nin.knaw.nl/wp-content/uploads/2019/03/CyControlProg.png)
 
