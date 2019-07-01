@@ -10,7 +10,7 @@ Please follow the instructions to program the firmware image to the DAQ :
 - Set the K1 jumper from open.
 
 ![](https://scope.nin.knaw.nl/wp-content/uploads/2019/03/DAQ_K1open_.png)
-- to close.
+- to closed.
 
 ![](https://scope.nin.knaw.nl/wp-content/uploads/2019/03/DAQ_K1close_.png)
 - Connect the DAQ to your computer.
