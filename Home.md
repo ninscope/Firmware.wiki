@@ -27,5 +27,6 @@ Select the device and select Program->FX3->I2C EEPROM from the menu.
 - The status bar will display "Programming of I2C EEPROM Succeeded" if the image is successfully programmed.
   
 - Set the jumper K1 to open again and re-connect the USB cable.
+
 ![](https://scope.nin.knaw.nl/wp-content/uploads/2019/03/DAQ_K1open_.png)
   
