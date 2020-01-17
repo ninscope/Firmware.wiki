@@ -5,6 +5,7 @@
 Please follow the instructions to program the firmware image to the DAQ : 
 
 - Check the hardware wiki how to modify the UCLA DAQ for use with the NINscope. ( https://github.com/ninscope/Hardware/wiki/7.-Modify-UCLA-DAQ)
+- Make sure switches on SW3 are set correctlly ( 1 - ON , 2 - ON , 3 - ON , 4 - OFF).
 - Download and Install de cypress EZ-USB FX3 SDK ( https://www.cypress.com/documentation/software-and-drivers/ez-usb-fx3-software-development-kit )
 - Or Download the USB Control Center [here](https://github.com/myriadrf/RASDR/tree/master/host/CyControl).
 - Set the K1 jumper from open.
