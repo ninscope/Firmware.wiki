@@ -25,7 +25,7 @@ Select the device and select Program->FX3->I2C EEPROM from the menu.
 
 - Select the firmware image you downloaded from Github.
 
-- The status bar will display "Programming of I2C EEPROM Succeeded" if the image is successfully programmed.
+- The status bar will display "Programming of I2C EEPROM Succeeded" if the image is successfully programmed. Note that this make take up to a minute. So please be patient.
   
 - Set the jumper K1 to open again and re-connect the USB cable.
 
