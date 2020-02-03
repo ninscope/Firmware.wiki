@@ -2,6 +2,10 @@
 [ [Firmware](https://github.com/ninscope/Firmware/wiki) ]
 [ [Software](https://github.com/ninscope/Software/wiki) ]
 
+***
+
+# Welcome to the NINscope firmware wiki
+
 Please follow the instructions to program the firmware image to the DAQ : 
 
 - Check the hardware wiki how to modify the UCLA DAQ for use with the NINscope. ( https://github.com/ninscope/Hardware/wiki/7.-Modify-UCLA-DAQ)
