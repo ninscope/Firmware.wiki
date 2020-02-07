@@ -3,7 +3,7 @@
 [ [Software](https://github.com/ninscope/Software/wiki) ]
 
 
-*Note specific instructions to follow in case firmware programming fails in <a href='##-windows-10'>Windows10</a>.*
+*Note specific instructions to follow in case firmware programming fails in <a href='#-windows-10-issues'>Windows10</a>.*
  <a href="#-">`^`</a>
 ***
 
@@ -38,7 +38,7 @@ Select the device and select Program->FX3->I2C EEPROM from the menu.
 
 ![](https://scope.nin.knaw.nl/wp-content/uploads/2019/03/DAQ_K1open_.png)
 
-## Windows10
+## Windows 10 issues
 
 Important Notice: if you do not have the Cypress SDK installed you may run into issues with the DAQ not being recognized and inability to upload the firmware in Windows 10. To solve this do the following: 
 
