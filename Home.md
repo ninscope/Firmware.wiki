@@ -2,6 +2,9 @@
 [ [Firmware](https://github.com/ninscope/Firmware/wiki) ]
 [ [Software](https://github.com/ninscope/Software/wiki) ]
 
+
+*Note specific instructions to follow in case firmware programming fails [Windows 10](#Windows 10 Issues).*
+
 ***
 
 # Welcome to the NINscope firmware wiki
@@ -34,4 +37,13 @@ Select the device and select Program->FX3->I2C EEPROM from the menu.
 - Set the jumper K1 to open again and re-connect the USB cable.
 
 ![](https://scope.nin.knaw.nl/wp-content/uploads/2019/03/DAQ_K1open_.png)
+
+# Windows 10 Issues
+
+Important Notice: if you do not have the Cypress SDK installed you may run into issues with the DAQ not being recognized and inability to upload the firmware in Windows 10. To solve this do the following: 
+
+1. Connect your DAQ with the K1 jumper set to allow firmware programming
+2. In Windows Device Manager go to Other Devices. You will notice that a 'WestBrdige' device is found when you connect the DAQ. Install the drivers found [ [here] (https://github.com/myriadrf/Windows-drivers/tree/master/WinDriver_LimeSDR-USB).
+3. Once the driver is installed when connecting the DAQ, you should see the Cypress FX3 USB BootLoader Service listed under Universal Serial Bus-contollers.
+4. Open the Cypress Control Center utility to upload the new firmware and afterwards don't forget to set the K1 jumper back to the right orientation.
   
