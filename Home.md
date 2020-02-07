@@ -4,7 +4,7 @@
 
 
 *Note specific instructions to follow in case firmware programming fails in <a href='#windows-10-issues'>Windows10</a>.*
- <a href="#-">`^`</a>
+
 ***
 
 # Welcome to the NINscope firmware wiki
