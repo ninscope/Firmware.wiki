@@ -3,7 +3,7 @@
 [ [Software](https://github.com/ninscope/Software/wiki) ]
 
 
-*Note specific instructions to follow in case firmware programming fails in <a href='#windows-10'>Windows10</a>.*
+*Note specific instructions to follow in case firmware programming fails in <a href='#-windows-10'>Windows10</a>.*
  <a href="#-">`^`</a>
 ***
 
