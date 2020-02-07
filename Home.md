@@ -38,7 +38,7 @@ Select the device and select Program->FX3->I2C EEPROM from the menu.
 
 ![](https://scope.nin.knaw.nl/wp-content/uploads/2019/03/DAQ_K1open_.png)
 
-# Windows 10 Issues
+## Windows 10 Issues
 
 Important Notice: if you do not have the Cypress SDK installed you may run into issues with the DAQ not being recognized and inability to upload the firmware in Windows 10. To solve this do the following: 
 
