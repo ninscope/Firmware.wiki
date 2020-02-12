@@ -5,10 +5,6 @@
 
 *Note specific instructions to follow in case firmware programming fails in <a href='#windows-10-issues'>Windows10</a>.*
 
-***
-
-# Welcome to the NINscope firmware wiki
-
 Please follow the instructions to program the firmware image to the DAQ : 
 
 - Check the [hardware wiki]( https://github.com/ninscope/Hardware/wiki/7.-Modify-UCLA-DAQ) on how to modify the UCLA DAQ for use with the NINscope. 
