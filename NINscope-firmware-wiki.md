@@ -1,7 +1,6 @@
-[ [Hardware](https://github.com/ninscope/Hardware/) ]
-[ [Firmware](https://github.com/ninscope/Firmware/wiki/NINscope-firmware-wiki) ]
-[ [Software](https://github.com/ninscope/Software/wiki/NINscope-Software-Wiki) ]
-
+ [Hardware](https://github.com/ninscope/Hardware/) -
+ [Firmware](https://github.com/ninscope/Firmware/wiki/NINscope-firmware-wiki) -
+[Software](https://github.com/ninscope/Software/wiki/NINscope-Software-Wiki) 
 
 *Note specific instructions to follow in case firmware programming fails in <a href='#windows-10-issues'>Windows10</a>.*
 
