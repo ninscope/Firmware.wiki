@@ -12,18 +12,18 @@ Please follow the instructions to program the firmware image to the DAQ :
 - **OR** [download](https://github.com/myriadrf/RASDR/tree/master/host/CyControl) the USB Control Center for Windows.
 - Set the K1 jumper from open...
 
-![](https://scope.nin.knaw.nl/wp-content/uploads/2019/03/DAQ_K1open_.png)
+![](images/DAQ_K1open_.png)
 - to closed.
 
-![](https://scope.nin.knaw.nl/wp-content/uploads/2019/03/DAQ_K1close_.png)
+![](images/DAQ_K1close_.png)
 - Connect the DAQ to your computer.
 - Start the Cypress Control Center utility.
 
-![](https://scope.nin.knaw.nl/wp-content/uploads/2019/03/CyControl.png)
+![](images/CyControl.png)
 
 Select the device and select Program->FX3->I2C EEPROM from the menu.
 
-![](https://scope.nin.knaw.nl/wp-content/uploads/2019/03/CyControlProg.png)
+![](images/CyControlProg.png)
 
 - Select the firmware image you downloaded from Github.
 
@@ -31,7 +31,7 @@ Select the device and select Program->FX3->I2C EEPROM from the menu.
   
 - Set the jumper K1 to open again and re-connect the USB cable.
 
-![](https://scope.nin.knaw.nl/wp-content/uploads/2019/03/DAQ_K1open_.png)
+![](images/DAQ_K1open_.png)
 
 ## Windows 10 issues
 
